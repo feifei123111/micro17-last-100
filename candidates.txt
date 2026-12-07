@@ -1,0 +1,15 @@
+Contest: What You'd Do With Your Last $100
+Slug: u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574
+Gate: one entry, 1-280 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-08 00:02 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. I'd spend my last $100 on a proper dinner with my parents, because compound interest never once texted me back. (111 chars) -> CHOSEN
+   -> CHOSEN. Concrete buy, honest reason, plain words, and a turn that sticks: compound interest — the 'correct' answer — is personified as someone who never texts back, which is why the dinner wins.
+2. Groceries, rent top-up, and a lottery ticket — in that order, because hope is cheapest when the fridge is full. (111 chars)
+   -> Sensible and quotable, but it is a budget, not a story; the dinner line has one buy and one reason, understood on one read.
+3. I'd buy $100 of instant noodles and a domain name, then build the thing that makes the next $100. (97 chars)
+   -> Energetic and founder-coded, yet it is the answer everyone expects from a builder; the brief rewards the honest detail over the expected one.
+4. All $100 on a decent pair of shoes — you can't outrun a bad month in shoes that hurt. (85 chars)
+   -> A good image, but the metaphor does the persuading; the reader remembers the shoes, not the reason.
+5. I'd put it in the bank, watch it earn 3 cents, and frame the statement as a reminder to never be here again. (108 chars)
+   -> Wry and memorable, but it is a joke about interest rates, not an answer about what the $100 is for.
